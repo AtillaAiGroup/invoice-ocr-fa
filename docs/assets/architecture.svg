@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="620" viewBox="0 0 1240 620" role="img">
+<title>Architecture: OCR text to audited invoice fields</title>
+<rect width="1240" height="620" fill="#FBF6EC"/>
+<rect x="24" y="24" width="1192" height="572" fill="none" stroke="#1F2A24" stroke-width="2"/>
+<text x="64.0" y="78.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C66" text-anchor="start" letter-spacing="2.5" >INVOICE-OCR-FA · ARCHITECTURE</text>
+<text x="64.0" y="132.0" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#1F2A24" text-anchor="start" >From OCR text to audited fields.</text>
+<text x="64.0" y="164.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6B7268" text-anchor="start" >Every field carries a confidence and flags saying how it was obtained and whether it validated.</text>
+<line x1="64" y1="188" x2="1176" y2="188" stroke="#1F2A24" stroke-width="1.5"/>
+<rect x="64.0" y="228" width="168" height="252" fill="#FFFFFF" stroke="#1F2A24" stroke-width="1.25"/>
+<rect x="64.0" y="228" width="168" height="8" fill="#0E7C66"/>
+<circle cx="74" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="88" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="102" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="116" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="130" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="144" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="158" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="172" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="186" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="200" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="214" cy="468" r="2.2" fill="#E3D9C4"/>
+<text x="80.0" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#0E7C66" text-anchor="start" >01</text>
+<text x="80.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1F2A24" text-anchor="start" >OCR text in</text>
+<text x="80.0" y="340.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#6B7268" text-anchor="start" >extract.py</text>
+<text x="80.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Plain text from your</text>
+<text x="80.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >own OCR engine —</text>
+<text x="80.0" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >this repo never</text>
+<text x="80.0" y="433.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >touches images.</text>
+<text x="240.8" y="361.0" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#6B7268" text-anchor="middle" >›</text>
+<rect x="249.6" y="228" width="168" height="252" fill="#FFFFFF" stroke="#1F2A24" stroke-width="1.25"/>
+<rect x="249.6" y="228" width="168" height="8" fill="#C47F00"/>
+<circle cx="259" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="273" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="287" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="301" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="315" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="329" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="343" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="357" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="371" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="385" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="399" cy="468" r="2.2" fill="#E3D9C4"/>
+<text x="265.6" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#C47F00" text-anchor="start" >02</text>
+<text x="265.6" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1F2A24" text-anchor="start" >Normalise</text>
+<text x="265.6" y="340.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#6B7268" text-anchor="start" >normalize.py</text>
+<text x="265.6" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Persian/Arabic digits,</text>
+<text x="265.6" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >ي/ك script variants,</text>
+<text x="265.6" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >thousand separators,</text>
+<text x="265.6" y="433.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >rial→toman, flagged.</text>
+<text x="426.4" y="361.0" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#6B7268" text-anchor="middle" >›</text>
+<rect x="435.2" y="228" width="168" height="252" fill="#FFFFFF" stroke="#1F2A24" stroke-width="1.25"/>
+<rect x="435.2" y="228" width="168" height="8" fill="#0E7C66"/>
+<circle cx="445" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="459" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="473" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="487" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="501" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="515" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="529" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="543" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="557" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="571" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="585" cy="468" r="2.2" fill="#E3D9C4"/>
+<text x="451.2" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#0E7C66" text-anchor="start" >03</text>
+<text x="451.2" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1F2A24" text-anchor="start" >Extract fields</text>
+<text x="451.2" y="340.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#6B7268" text-anchor="start" >extract.py</text>
+<text x="451.2" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Label-heuristic parsing:</text>
+<text x="451.2" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >parties, Jalali dates,</text>
+<text x="451.2" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >line items, VAT,</text>
+<text x="451.2" y="433.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >discount, grand total.</text>
+<text x="612.0" y="361.0" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#6B7268" text-anchor="middle" >›</text>
+<rect x="620.8" y="228" width="168" height="252" fill="#FFFFFF" stroke="#1F2A24" stroke-width="1.25"/>
+<rect x="620.8" y="228" width="168" height="8" fill="#C47F00"/>
+<circle cx="630" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="644" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="658" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="672" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="686" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="700" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="714" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="728" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="742" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="756" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="770" cy="468" r="2.2" fill="#E3D9C4"/>
+<text x="636.8" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#C47F00" text-anchor="start" >04</text>
+<text x="636.8" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1F2A24" text-anchor="start" >Validate</text>
+<text x="636.8" y="340.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#6B7268" text-anchor="start" >validators.py</text>
+<text x="636.8" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Sheba mod-97, national-</text>
+<text x="636.8" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >code checksum, real</text>
+<text x="636.8" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Jalali calendar incl.</text>
+<text x="636.8" y="433.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >leap years, phones.</text>
+<text x="797.6" y="361.0" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#6B7268" text-anchor="middle" >›</text>
+<rect x="806.4" y="228" width="168" height="252" fill="#FFFFFF" stroke="#1F2A24" stroke-width="1.25"/>
+<rect x="806.4" y="228" width="168" height="8" fill="#0E7C66"/>
+<circle cx="816" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="830" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="844" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="858" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="872" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="886" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="900" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="914" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="928" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="942" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="956" cy="468" r="2.2" fill="#E3D9C4"/>
+<text x="822.4" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#0E7C66" text-anchor="start" >05</text>
+<text x="822.4" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1F2A24" text-anchor="start" >Cross-check</text>
+<text x="822.4" y="340.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#6B7268" text-anchor="start" >extract.py</text>
+<text x="822.4" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Items vs subtotal, VAT</text>
+<text x="822.4" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >arithmetic, amount-in-</text>
+<text x="822.4" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >words vs total. Mismatch</text>
+<text x="822.4" y="433.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >is reported, never fixed.</text>
+<text x="983.2" y="361.0" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#6B7268" text-anchor="middle" >›</text>
+<rect x="992.0" y="228" width="168" height="252" fill="#FFFFFF" stroke="#1F2A24" stroke-width="1.25"/>
+<rect x="992.0" y="228" width="168" height="8" fill="#C47F00"/>
+<circle cx="1002" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1016" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1030" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1044" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1058" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1072" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1086" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1100" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1114" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1128" cy="468" r="2.2" fill="#E3D9C4"/>
+<circle cx="1142" cy="468" r="2.2" fill="#E3D9C4"/>
+<text x="1008.0" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#C47F00" text-anchor="start" >06</text>
+<text x="1008.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1F2A24" text-anchor="start" >Report</text>
+<text x="1008.0" y="340.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#6B7268" text-anchor="start" >report.py · web.py</text>
+<text x="1008.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >JSON / Markdown with</text>
+<text x="1008.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >per-field confidence</text>
+<text x="1008.0" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >and flags; Persian RTL</text>
+<text x="1008.0" y="433.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1F2A24" text-anchor="start" >web UI on stdlib HTTP.</text>
+<text x="64.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#1F2A24" text-anchor="start" >Honest scope: text layer only (“bring your own OCR”). The production OCR + LLM pipeline over invoice images lives at atillai.ir.</text>
+<text x="64.0" y="568.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="14" font-weight="400" fill="#6B7268" text-anchor="start" >Zero dependencies · Python 3.10+ · CLI: atillai-invoice parse|demo|serve</text>
+</svg>
